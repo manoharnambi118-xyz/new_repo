@@ -1,2 +1,5 @@
 cd - refers to change directory 
 ps - returns the current running process
+asdfg
+anvkffl
+askskdml
